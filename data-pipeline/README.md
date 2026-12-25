@@ -15,7 +15,7 @@ Builds the offline data bundle served from `https://s3.casthook.dev/dict-data` (
 
 ## Running
 
-Each loader downloads its source, parses, and writes into `build/`. They're idempotent — re-running skips work that's already done.
+Each loader downloads its source, parses, and writes into `build/`. They're idempotent — re-running skips work that's already done. Needs Node 22 or later.
 
 ```bash
 cd data-pipeline
@@ -31,7 +31,7 @@ npm run build:ngrams        # requires WIKI_TEXT_DIR (see below)
 npm run build:manifest      # walks build/, writes manifest.json with hashes
 ```
 
-The server only accepts artifacts whose sha256 and size match `src/data/pinned.ts`, so a new bundle needs its `manifest.json` values copied there in the same change that publishes it.
+The server only accepts artifacts whose sha256 and size match `src/data/pinned.ts`, so a new bundle needs its `manifest.json` values copied there in the same change that publishes it. The hash of a SQLite file also depends on the SQLite version inside `better-sqlite3`, so a rebuild with another version changes it even when every row is the same.
 
 ### Wikipedia n-grams (the big one)
 

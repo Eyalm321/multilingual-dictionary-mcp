@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Maintenance
+- The offline data pipeline moves from `better-sqlite3` 11.10.0 to 13.2.0, which has no install script, so `semver` and the rest of the install-time packages are gone from its lockfile. It now needs Node 22 or later. The published package does not include the pipeline.
+
 ## 0.4.0 (2026-11-22)
 
 ### Changed
