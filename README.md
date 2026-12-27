@@ -38,7 +38,9 @@ npm install -g multilingual-dictionary-mcp
 }
 ```
 
-On first run, the server downloads its data bundle (~5.4 GB compressed → ~15.6 GB on disk) from `https://s3.casthook.dev/dict-data` (override with `MDM_CDN_BASE`, for example to point at a mirror) into `~/.cache/multilingual-dictionary-mcp/` (overridable via `MDM_DATA_DIR`). Each artifact is gzip-decompressed during the stream and must match the SHA-256 and size pinned in the package (`src/data/pinned.ts`); the data host's own manifest is not trusted, and anything that doesn't match is refused. A complete local cache is used as-is without contacting the host, so an unreachable host never affects an existing install. Subsequent runs are instant.
+On first run, the server downloads its data bundle (~5.4 GB compressed → ~15.6 GB on disk) from `https://cdn.eyalmizrachi.com` (override with `MDM_CDN_BASE`, for example to point at a mirror) into the folder `.cache/multilingual-dictionary-mcp` in your home folder (overridable via `MDM_DATA_DIR`). Each artifact is gzip-decompressed during the stream and must match the SHA-256 and size pinned in the package (`src/data/pinned.ts`); the data host's own manifest is not trusted, and anything that doesn't match is refused. A complete local cache is used as-is without contacting the host, so an unreachable host never affects an existing install. Subsequent runs are instant.
+
+Versions 0.3.6 to 0.4.0 download from an earlier address. If their first download fails, update to the latest version, or set `MDM_CDN_BASE=https://cdn.eyalmizrachi.com`.
 
 ## Tools
 

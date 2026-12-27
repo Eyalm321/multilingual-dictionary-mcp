@@ -14,7 +14,7 @@ import { BUILD_DIR, sha256OfFile } from "./common";
 const MANIFEST_VERSION = 3;
 const CDN_BASE =
   process.env.MDM_CDN_BASE ||
-  "https://s3.casthook.dev/dict-data";
+  "https://cdn.eyalmizrachi.com";
 
 interface Artifact {
   name: string;

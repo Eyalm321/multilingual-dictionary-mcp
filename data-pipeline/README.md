@@ -1,6 +1,6 @@
 # multilingual-dictionary-mcp data pipeline
 
-Builds the offline data bundle served from `https://s3.casthook.dev/dict-data` (the server's default `MDM_CDN_BASE`).
+Builds the offline data bundle served from `https://cdn.eyalmizrachi.com` (the server's default `MDM_CDN_BASE`).
 
 ## What it produces
 

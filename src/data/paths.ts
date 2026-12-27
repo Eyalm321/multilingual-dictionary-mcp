@@ -7,7 +7,7 @@ export const DATA_DIR =
 
 export const CDN_BASE =
   process.env.MDM_CDN_BASE ||
-  "https://s3.casthook.dev/dict-data";
+  "https://cdn.eyalmizrachi.com";
 
 export function manifestUrl(): string {
   return `${CDN_BASE}/manifest.json`;

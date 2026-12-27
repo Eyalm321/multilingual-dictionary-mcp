@@ -1,8 +1,15 @@
 # Changelog
 
-## Unreleased
+## 0.4.1
+
+Patch release: no tool or API changes, same data bundle, same Node support.
+
+### Data bundle
+- **New download address.** The bundle is now served from `https://cdn.eyalmizrachi.com`. The files are the same, so a complete local cache is kept and nothing is downloaded again. `MDM_CDN_BASE` still overrides it.
 
 ### Maintenance
+- `better-sqlite3` 13.0.3 → 13.2.0 (#26).
+- `cross-spawn` 7.1.2 in the lockfile (#27), `vite` 8.3.8 for the tests (#24). The local store is now also tested with real SQLite files (#29).
 - The offline data pipeline moves from `better-sqlite3` 11.10.0 to 13.2.0, which has no install script, so `semver` and the rest of the install-time packages are gone from its lockfile. It now needs Node 22 or later. The published package does not include the pipeline.
 
 ## 0.4.0 (2026-11-22)
